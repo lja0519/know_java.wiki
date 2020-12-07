@@ -69,39 +69,40 @@
 
 
 새 코드
-
-private static final Map<CharSequence, CharSequence> KAKAOMAP_ESCAPE;
-static {
-
-
-
-
-
-
-}
-
-private static final Map<CharSequence, CharSequence> KAKAOMAP_UNESCAPE =
-Collections.unmodifiableMap(EntityArrays.invert(KAKAOMAP_ESCAPE));
-
-private static final CharSequenceTranslator ESCAPE_PARAMS;
-static {
-
-
-
-}
-
-private static final CharSequenceTranslator UNESCAPE_PARAMS;
-static {
-
-
-
-}
-
-public static final String escape(final String value) {
-
-
-}
-
-public static final String unescape(final String value) {
-
-}
+새 코드	
+	
+	private static final Map<CharSequence, CharSequence> KAKAOMAP_ESCAPE;
+	static {
+	
+	
+	
+	
+	
+	
+	}
+	
+	private static final Map<CharSequence, CharSequence> KAKAOMAP_UNESCAPE =
+	Collections.unmodifiableMap(EntityArrays.invert(KAKAOMAP_ESCAPE));
+	
+	private static final CharSequenceTranslator ESCAPE_PARAMS;
+	static {
+	
+	
+	
+	}
+	
+	private static final CharSequenceTranslator UNESCAPE_PARAMS;
+	static {
+	
+	
+	
+	}
+	
+	public static final String escape(final String value) {
+	
+	
+	}
+	
+	public static final String unescape(final String value) {
+	
+	}
