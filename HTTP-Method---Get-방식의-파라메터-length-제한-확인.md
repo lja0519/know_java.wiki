@@ -10,4 +10,4 @@
 SerlvetRequest API를 찾아보면 "Request parameters are extra information sent with the request. For HTTP servlets, parameters are contained in the query string or posted form data.” 로 GET방식을 받을 경우엔 query string , POST 방식의 form data 를 이용하므로 length 제한 문제가 있습니다.
 8. 실제로 url 에 파라메터를 담아 테스트 결과 " java.lang.IllegalArgumentException: Request header is too large” 라는 에러를 냅니다.
 
--> 결론: HTTP 문서상 length 제한은 없는게 맞다 -> 그러나 실제 사용할 떄는 제한을 있다고 판단하는게 맞다 (프레임워크, 브라우저의 영향을 받음)
+-> 결론: HTTP 문서상 length 제한은 없는게 맞다 -> 그러나 실제 사용할 경우에는 제한을 있다고 판단하는게 맞다 (프레임워크, 브라우저의 영향을 받음)
